@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "livekit-service-agent-doc"
+  description: "Document for LiveKit Service Agent deployment"
+  annotations:
+    github.com/project-slug: gopichandar-bayer/livekit-service-agent-doc
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: documentation
+  lifecycle: experimental
+  owner: "group:default/livekit-platform-doc-team"

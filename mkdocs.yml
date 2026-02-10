@@ -1,0 +1,12 @@
+site_name: "livekit-service-agent-doc"
+site_description: "Document for LiveKit Service Agent deployment"
+repo_url: https://github.com/gopichandar-bayer/livekit-service-agent-doc
+edit_uri: edit/main/docs
+
+nav:
+  - Introduction: index.md
+  - Contributors: contributors.md
+  - Contributing: contributing.md
+
+plugins:
+  - techdocs-core
